@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Learn Numbers - Sign Language</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <i class="fas fa-hands"></i> Sign Language Hub
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="alphabets.html" class="nav-link">Alphabets</a></li>
+                <li><a href="numbers.html" class="nav-link active">Numbers</a></li>
+                <li><a href="words.html" class="nav-link">Common Words</a></li>
+                <li><a href="quiz.html" class="nav-link">Quiz</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <h1>Learn ASL Numbers</h1>
+        <p>Master signing numbers from 0 to 9</p>
+    </section>
+
+    <!-- Main Content -->
+    <main class="container">
+        <div class="numbers-grid">
+            <div class="number-card">
+                <div class="number-display">0</div>
+                <div class="sign-container">
+                    <div class="hand-icon">👌</div>
+                </div>
+                <p class="description">Form a circle with thumb and index finger. All other fingers extended.</p>
+                <button class="btn-small" onclick="playAudio('0')">🔊 Say Zero</button>
+            </div>
+
+            <div class="number-card">
+                <div class="number-display">1</div>
+                <div class="sign-container">
+                    <div class="hand-icon">☝️</div>
+                </div>
+                <p class="description">Hold up your index finger. All other fingers down.</p>
+                <button class="btn-small" onclick="playAudio('1')">🔊 Say One</button>
+            </div>
+
+            <div class="number-card">
+                <div class="number-display">2</div>
+                <div class="sign-container">
+                    <div class="hand-icon">✌️</div>
+                </div>
+                <p class="description">Index and middle fingers extended. Thumb and other fingers down.</p>
+                <button class="btn-small" onclick="playAudio('2')">🔊 Say Two</button>
+            </div>
+
+            <div class="number-card">
+                <div class="number-display">3</div>
+                <div class="sign-container">
+                    <div class="hand-icon">🖐️</div>
+                </div>
+                <p class="description">Index, middle, and ring fingers extended. Other fingers down.</p>
+                <button class="btn-small" onclick="playAudio('3')">🔊 Say Three</button>
+            </div>
+
+            <div class="number-card">
+                <div class="number-display">4</div>
+                <div class="sign-container">
+                    <div class="hand-icon">🖐️</div>
+                </div>
+                <p class="description">All four fingers extended. Thumb down or to side.</p>
+                <button class="btn-small" onclick="playAudio('4')">🔊 Say Four</button>
+            </div>
+
+            <div class="number-card">
+                <div class="number-display">5</div>
+                <div class="sign-container">
+                    <div class="hand-icon">✋</div>
+                </div>
+                <p class="description">All fingers and thumb extended in open hand position.</p>
+                <button class="btn-small" onclick="playAudio('5')">🔊 Say Five</button>
+            </div>
+
+            <div class="number-card">
+                <div class="number-display">6</div>
+                <div class="sign-container">
+                    <div class="hand-icon">✋</div>
+                </div>
+                <p class="description">Thumb and index extended, middle and ring extended, pinky down.</p>
+                <button class="btn-small" onclick="playAudio('6')">🔊 Say Six</button>
+            </div>
+
+            <div class="number-card">
+                <div class="number-display">7</div>
+                <div class="sign-container">
+                    <div class="hand-icon">✋</div>
+                </div>
+                <p class="description">Thumb, index, middle extended, ring and pinky down.</p>
+                <button class="btn-small" onclick="playAudio('7')">🔊 Say Seven</button>
+            </div>
+
+            <div class="number-card">
+                <div class="number-display">8</div>
+                <div class="sign-container">
+                    <div class="hand-icon">✋</div>
+                </div>
+                <p class="description">Thumb, index, middle, ring extended, pinky down.</p>
+                <button class="btn-small" onclick="playAudio('8')">🔊 Say Eight</button>
+            </div>
+
+            <div class="number-card">
+                <div class="number-display">9</div>
+                <div class="sign-container">
+                    <div class="hand-icon">✋</div>
+                </div>
+                <p class="description">All fingers and thumb extended. This is the complete hand.</p>
+                <button class="btn-small" onclick="playAudio('9')">🔊 Say Nine</button>
+            </div>
+        </div>
+
+        <!-- Advanced Numbers Section -->
+        <section class="advanced-numbers">
+            <h2>Advanced Numbers</h2>
+            <div class="advanced-content">
+                <div class="advanced-card">
+                    <h3>10-19</h3>
+                    <p>Use a fist and show fingers one at a time while moving your hand slightly.</p>
+                </div>
+                <div class="advanced-card">
+                    <h3>20-99</h3>
+                    <p>Combine tens and ones. Show the tens number first, then the ones.</p>
+                </div>
+                <div class="advanced-card">
+                    <h3>100+</h3>
+                    <p>Use the C-hand shape for hundreds and combine with other numbers.</p>
+                </div>
+                <div class="advanced-card">
+                    <h3>Money</h3>
+                    <p>Make a pinching motion with your thumb and fingers to indicate amounts.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>About Us</h4>
+                <p>Sign Language Hub is dedicated to making sign language accessible to everyone, breaking down communication barriers.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="alphabets.html">Alphabets</a></li>
+                    <li><a href="numbers.html">Numbers</a></li>
+                    <li><a href="words.html">Common Words</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Contact Us</h4>
+                <p>Email: info@signlanguagehub.com</p>
+                <p>Phone: 1-800-SIGN-123</p>
+            </div>
+            <div class="footer-section">
+                <h4>Follow Us</h4>
+                <div class="social-links">
+                    <a href="#" target="_blank"><i class="fab fa-facebook"></i></a>
+                    <a href="#" target="_blank"><i class="fab fa-twitter"></i></a>
+                    <a href="#" target="_blank"><i class="fab fa-youtube"></i></a>
+                    <a href="#" target="_blank"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Sign Language Learning Hub. All rights reserved. | Designed for accessibility.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

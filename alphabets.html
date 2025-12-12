@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Learn Alphabets - Sign Language</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <i class="fas fa-hands"></i> Sign Language Hub
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="alphabets.html" class="nav-link active">Alphabets</a></li>
+                <li><a href="numbers.html" class="nav-link">Numbers</a></li>
+                <li><a href="words.html" class="nav-link">Common Words</a></li>
+                <li><a href="quiz.html" class="nav-link">Quiz</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <h1>Learn ASL Alphabets</h1>
+        <p>Master the 26 letters of American Sign Language</p>
+    </section>
+
+    <!-- Main Content -->
+    <main class="container">
+        <div class="alphabet-grid">
+            <div class="alphabet-card">
+                <div class="letter-display">A</div>
+                <div class="sign-container">
+                    <div class="hand-icon">✋</div>
+                </div>
+                <p class="description">Make a fist with your thumb sticking out to the side.</p>
+                <button class="btn-small" onclick="playAudio('A')">🔊 Pronounce</button>
+            </div>
+
+            <div class="alphabet-card">
+                <div class="letter-display">B</div>
+                <div class="sign-container">
+                    <div class="hand-icon">🖐️</div>
+                </div>
+                <p class="description">Open hand with thumb to side and fingers together.</p>
+                <button class="btn-small" onclick="playAudio('B')">🔊 Pronounce</button>
+            </div>
+
+            <div class="alphabet-card">
+                <div class="letter-display">C</div>
+                <div class="sign-container">
+                    <div class="hand-icon">🤚</div>
+                </div>
+                <p class="description">Make a C-shape with your hand, fingers curved.</p>
+                <button class="btn-small" onclick="playAudio('C')">🔊 Pronounce</button>
+            </div>
+
+            <div class="alphabet-card">
+                <div class="letter-display">D</div>
+                <div class="sign-container">
+                    <div class="hand-icon">☝️</div>
+                </div>
+                <p class="description">Index and thumb up, other fingers folded down.</p>
+                <button class="btn-small" onclick="playAudio('D')">🔊 Pronounce</button>
+            </div>
+
+            <div class="alphabet-card">
+                <div class="letter-display">E</div>
+                <div class="sign-container">
+                    <div class="hand-icon">✋</div>
+                </div>
+                <p class="description">Fingers bent, thumb tucked inside fist.</p>
+                <button class="btn-small" onclick="playAudio('E')">🔊 Pronounce</button>
+            </div>
+
+            <div class="alphabet-card">
+                <div class="letter-display">F</div>
+                <div class="sign-container">
+                    <div class="hand-icon">🤟</div>
+                </div>
+                <p class="description">Index and middle finger up, thumb and two fingers together.</p>
+                <button class="btn-small" onclick="playAudio('F')">🔊 Pronounce</button>
+            </div>
+
+            <div class="alphabet-card">
+                <div class="letter-display">G</div>
+                <div class="sign-container">
+                    <div class="hand-icon">🤏</div>
+                </div>
+                <p class="description">Index and thumb pointing out, other fingers down.</p>
+                <button class="btn-small" onclick="playAudio('G')">🔊 Pronounce</button>
+            </div>
+
+            <div class="alphabet-card">
+                <div class="letter-display">H</div>
+                <div class="sign-container">
+                    <div class="hand-icon">☝️</div>
+                </div>
+                <p class="description">Index and middle finger up and apart, other fingers down.</p>
+                <button class="btn-small" onclick="playAudio('H')">🔊 Pronounce</button>
+            </div>
+
+            <div class="alphabet-card">
+                <div class="letter-display">I</div>
+                <div class="sign-container">
+                    <div class="hand-icon">☝️</div>
+                </div>
+                <p class="description">Only pinky finger extended upward.</p>
+                <button class="btn-small" onclick="playAudio('I')">🔊 Pronounce</button>
+            </div>
+
+            <div class="alphabet-card">
+                <div class="letter-display">J</div>
+                <div class="sign-container">
+                    <div class="hand-icon">☝️</div>
+                </div>
+                <p class="description">Pinky extended, then curve downward in J motion.</p>
+                <button class="btn-small" onclick="playAudio('J')">🔊 Pronounce</button>
+            </div>
+
+            <div class="alphabet-card">
+                <div class="letter-display">K</div>
+                <div class="sign-container">
+                    <div class="hand-icon">🤘</div>
+                </div>
+                <p class="description">Index and middle extended, thumb between them.</p>
+                <button class="btn-small" onclick="playAudio('K')">🔊 Pronounce</button>
+            </div>
+
+            <div class="alphabet-card">
+                <div class="letter-display">L</div>
+                <div class="sign-container">
+                    <div class="hand-icon">🤟</div>
+                </div>
+                <p class="description">Thumb and index extended at right angle.</p>
+                <button class="btn-small" onclick="playAudio('L')">🔊 Pronounce</button>
+            </div>
+
+            <div class="alphabet-card">
+                <div class="letter-display">M</div>
+                <div class="sign-container">
+                    <div class="hand-icon">✋</div>
+                </div>
+                <p class="description">Thumb between index and middle, three fingers forward.</p>
+                <button class="btn-small" onclick="playAudio('M')">🔊 Pronounce</button>
+            </div>
+
+            <div class="alphabet-card">
+                <div class="letter-display">N</div>
+                <div class="sign-container">
+                    <div class="hand-icon">✊</div>
+                </div>
+                <p class="description">Thumb between index and middle, two fingers forward.</p>
+                <button class="btn-small" onclick="playAudio('N')">🔊 Pronounce</button>
+            </div>
+
+            <div class="alphabet-card">
+                <div class="letter-display">O</div>
+                <div class="sign-container">
+                    <div class="hand-icon">👌</div>
+                </div>
+                <p class="description">All fingers curved to form a circle/O shape.</p>
+                <button class="btn-small" onclick="playAudio('O')">🔊 Pronounce</button>
+            </div>
+
+            <div class="alphabet-card">
+                <div class="letter-display">P</div>
+                <div class="sign-container">
+                    <div class="hand-icon">🤏</div>
+                </div>
+                <p class="description">Thumb and index extended downward at angle.</p>
+                <button class="btn-small" onclick="playAudio('P')">🔊 Pronounce</button>
+            </div>
+
+            <div class="alphabet-card">
+                <div class="letter-display">Q</div>
+                <div class="sign-container">
+                    <div class="hand-icon">🤏</div>
+                </div>
+                <p class="description">Like P, but with more downward curve.</p>
+                <button class="btn-small" onclick="playAudio('Q')">🔊 Pronounce</button>
+            </div>
+
+            <div class="alphabet-card">
+                <div class="letter-display">R</div>
+                <div class="sign-container">
+                    <div class="hand-icon">🖖</div>
+                </div>
+                <p class="description">Index and middle crossed, other fingers down.</p>
+                <button class="btn-small" onclick="playAudio('R')">🔊 Pronounce</button>
+            </div>
+
+            <div class="alphabet-card">
+                <div class="letter-display">S</div>
+                <div class="sign-container">
+                    <div class="hand-icon">✊</div>
+                </div>
+                <p class="description">Make a closed fist.</p>
+                <button class="btn-small" onclick="playAudio('S')">🔊 Pronounce</button>
+            </div>
+
+            <div class="alphabet-card">
+                <div class="letter-display">T</div>
+                <div class="sign-container">
+                    <div class="hand-icon">✊</div>
+                </div>
+                <p class="description">Thumb between index and middle fingers.</p>
+                <button class="btn-small" onclick="playAudio('T')">🔊 Pronounce</button>
+            </div>
+
+            <div class="alphabet-card">
+                <div class="letter-display">U</div>
+                <div class="sign-container">
+                    <div class="hand-icon">🖐️</div>
+                </div>
+                <p class="description">Index and middle fingers extended together upward.</p>
+                <button class="btn-small" onclick="playAudio('U')">🔊 Pronounce</button>
+            </div>
+
+            <div class="alphabet-card">
+                <div class="letter-display">V</div>
+                <div class="sign-container">
+                    <div class="hand-icon">✌️</div>
+                </div>
+                <p class="description">Index and middle fingers spread in V shape.</p>
+                <button class="btn-small" onclick="playAudio('V')">🔊 Pronounce</button>
+            </div>
+
+            <div class="alphabet-card">
+                <div class="letter-display">W</div>
+                <div class="sign-container">
+                    <div class="hand-icon">🖐️</div>
+                </div>
+                <p class="description">Index, middle, and ring fingers extended and spread.</p>
+                <button class="btn-small" onclick="playAudio('W')">🔊 Pronounce</button>
+            </div>
+
+            <div class="alphabet-card">
+                <div class="letter-display">X</div>
+                <div class="sign-container">
+                    <div class="hand-icon">☝️</div>
+                </div>
+                <p class="description">Index finger bent in X shape.</p>
+                <button class="btn-small" onclick="playAudio('X')">🔊 Pronounce</button>
+            </div>
+
+            <div class="alphabet-card">
+                <div class="letter-display">Y</div>
+                <div class="sign-container">
+                    <div class="hand-icon">🤟</div>
+                </div>
+                <p class="description">Thumb and pinky extended, other fingers down.</p>
+                <button class="btn-small" onclick="playAudio('Y')">🔊 Pronounce</button>
+            </div>
+
+            <div class="alphabet-card">
+                <div class="letter-display">Z</div>
+                <div class="sign-container">
+                    <div class="hand-icon">☝️</div>
+                </div>
+                <p class="description">Index finger traces Z shape in the air.</p>
+                <button class="btn-small" onclick="playAudio('Z')">🔊 Pronounce</button>
+            </div>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>About Us</h4>
+                <p>Sign Language Hub is dedicated to making sign language accessible to everyone, breaking down communication barriers.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="alphabets.html">Alphabets</a></li>
+                    <li><a href="numbers.html">Numbers</a></li>
+                    <li><a href="words.html">Common Words</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Contact Us</h4>
+                <p>Email: info@signlanguagehub.com</p>
+                <p>Phone: 1-800-SIGN-123</p>
+            </div>
+            <div class="footer-section">
+                <h4>Follow Us</h4>
+                <div class="social-links">
+                    <a href="#" target="_blank"><i class="fab fa-facebook"></i></a>
+                    <a href="#" target="_blank"><i class="fab fa-twitter"></i></a>
+                    <a href="#" target="_blank"><i class="fab fa-youtube"></i></a>
+                    <a href="#" target="_blank"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Sign Language Learning Hub. All rights reserved. | Designed for accessibility.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

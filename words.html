@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Common Words - Sign Language</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <i class="fas fa-hands"></i> Sign Language Hub
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="alphabets.html" class="nav-link">Alphabets</a></li>
+                <li><a href="numbers.html" class="nav-link">Numbers</a></li>
+                <li><a href="words.html" class="nav-link active">Common Words</a></li>
+                <li><a href="quiz.html" class="nav-link">Quiz</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <h1>Learn Common Words</h1>
+        <p>Master essential everyday words and phrases</p>
+    </section>
+
+    <!-- Main Content -->
+    <main class="container">
+        <!-- Greetings Section -->
+        <section class="words-section">
+            <h2>Greetings</h2>
+            <div class="words-grid">
+                <div class="word-card">
+                    <div class="word-icon">👋</div>
+                    <h3>Hello</h3>
+                    <p>Wave your hand side to side with an open palm facing outward. A friendly greeting.</p>
+                    <button class="btn-small" onclick="playVideo('hello')">▶ See Sign</button>
+                </div>
+
+                <div class="word-card">
+                    <div class="word-icon">🙌</div>
+                    <h3>Goodbye</h3>
+                    <p>Raise your hand with palm facing outward and wave fingers downward. Say goodbye.</p>
+                    <button class="btn-small" onclick="playVideo('goodbye')">▶ See Sign</button>
+                </div>
+
+                <div class="word-card">
+                    <div class="word-icon">✨</div>
+                    <h3>Thank You</h3>
+                    <p>Put your hand near your mouth and bring it down. Show gratitude and appreciation.</p>
+                    <button class="btn-small" onclick="playVideo('thank-you')">▶ See Sign</button>
+                </div>
+
+                <div class="word-card">
+                    <div class="word-icon">🙏</div>
+                    <h3>Please</h3>
+                    <p>Place your hand on your chest and make a circular motion. A polite request.</p>
+                    <button class="btn-small" onclick="playVideo('please')">▶ See Sign</button>
+                </div>
+
+                <div class="word-card">
+                    <div class="word-icon">🤝</div>
+                    <h3>Nice to Meet You</h3>
+                    <p>Sign "nice" then "meet" then point to the other person with both hands.</p>
+                    <button class="btn-small" onclick="playVideo('nice-meet')">▶ See Sign</button>
+                </div>
+
+                <div class="word-card">
+                    <div class="word-icon">😊</div>
+                    <h3>How Are You?</h3>
+                    <p>Point to the other person and make an upward twisting motion with both hands.</p>
+                    <button class="btn-small" onclick="playVideo('how-are-you')">▶ See Sign</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Questions Section -->
+        <section class="words-section">
+            <h2>Common Questions</h2>
+            <div class="words-grid">
+                <div class="word-card">
+                    <div class="word-icon">❓</div>
+                    <h3>What?</h3>
+                    <p>Hold both hands in front of you with palms up and shrug your shoulders.</p>
+                    <button class="btn-small" onclick="playVideo('what')">▶ See Sign</button>
+                </div>
+
+                <div class="word-card">
+                    <div class="word-icon">❓</div>
+                    <h3>Where?</h3>
+                    <p>Point your index finger outward with a questioning expression on your face.</p>
+                    <button class="btn-small" onclick="playVideo('where')">▶ See Sign</button>
+                </div>
+
+                <div class="word-card">
+                    <div class="word-icon">❓</div>
+                    <h3>When?</h3>
+                    <p>Point to your wrist watch area or make a circling motion with your finger.</p>
+                    <button class="btn-small" onclick="playVideo('when')">▶ See Sign</button>
+                </div>
+
+                <div class="word-card">
+                    <div class="word-icon">❓</div>
+                    <h3>Who?</h3>
+                    <p>Point your thumb at your chin and make a small circular motion.</p>
+                    <button class="btn-small" onclick="playVideo('who')">▶ See Sign</button>
+                </div>
+
+                <div class="word-card">
+                    <div class="word-icon">❓</div>
+                    <h3>Why?</h3>
+                    <p>Place your right hand on your forehead, then move it forward with fingers spread.</p>
+                    <button class="btn-small" onclick="playVideo('why')">▶ See Sign</button>
+                </div>
+
+                <div class="word-card">
+                    <div class="word-icon">❓</div>
+                    <h3>How?</h3>
+                    <p>Touch your chest with both hands and roll them towards you.</p>
+                    <button class="btn-small" onclick="playVideo('how')">▶ See Sign</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Emotions Section -->
+        <section class="words-section">
+            <h2>Emotions & Feelings</h2>
+            <div class="words-grid">
+                <div class="word-card">
+                    <div class="word-icon">😊</div>
+                    <h3>Happy</h3>
+                    <p>Circle your hands on your chest with a smiling face expression.</p>
+                    <button class="btn-small" onclick="playVideo('happy')">▶ See Sign</button>
+                </div>
+
+                <div class="word-card">
+                    <div class="word-icon">😢</div>
+                    <h3>Sad</h3>
+                    <p>Trace your fingers down from your eyes as if tears are falling with a sad face.</p>
+                    <button class="btn-small" onclick="playVideo('sad')">▶ See Sign</button>
+                </div>
+
+                <div class="word-card">
+                    <div class="word-icon">😡</div>
+                    <h3>Angry</h3>
+                    <p>Make a fist and tap your jaw with an angry facial expression.</p>
+                    <button class="btn-small" onclick="playVideo('angry')">▶ See Sign</button>
+                </div>
+
+                <div class="word-card">
+                    <div class="word-icon">😴</div>
+                    <h3>Tired</h3>
+                    <p>Close your hands and bring them down from your eyes with a tired expression.</p>
+                    <button class="btn-small" onclick="playVideo('tired')">▶ See Sign</button>
+                </div>
+
+                <div class="word-card">
+                    <div class="word-icon">😄</div>
+                    <h3>Excited</h3>
+                    <p>Clap your hands and bounce slightly with an enthusiastic facial expression.</p>
+                    <button class="btn-small" onclick="playVideo('excited')">▶ See Sign</button>
+                </div>
+
+                <div class="word-card">
+                    <div class="word-icon">🤔</div>
+                    <h3>Confused</h3>
+                    <p>Tap your forehead and shrug with a confused facial expression.</p>
+                    <button class="btn-small" onclick="playVideo('confused')">▶ See Sign</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Family Section -->
+        <section class="words-section">
+            <h2>Family Members</h2>
+            <div class="words-grid">
+                <div class="word-card">
+                    <div class="word-icon">👨‍👩‍👧‍👦</div>
+                    <h3>Family</h3>
+                    <p>Circle both hands around your face then separate them in front of you.</p>
+                    <button class="btn-small" onclick="playVideo('family')">▶ See Sign</button>
+                </div>
+
+                <div class="word-card">
+                    <div class="word-icon">👩</div>
+                    <h3>Mother</h3>
+                    <p>Tap your chin twice with your thumb. The female sign position.</p>
+                    <button class="btn-small" onclick="playVideo('mother')">▶ See Sign</button>
+                </div>
+
+                <div class="word-card">
+                    <div class="word-icon">👨</div>
+                    <h3>Father</h3>
+                    <p>Tap your forehead twice with your thumb. The male sign position.</p>
+                    <button class="btn-small" onclick="playVideo('father')">▶ See Sign</button>
+                </div>
+
+                <div class="word-card">
+                    <div class="word-icon">👧</div>
+                    <h3>Sister</h3>
+                    <p>Sign "girl" then sign "same" by putting your hands together.</p>
+                    <button class="btn-small" onclick="playVideo('sister')">▶ See Sign</button>
+                </div>
+
+                <div class="word-card">
+                    <div class="word-icon">👦</div>
+                    <h3>Brother</h3>
+                    <p>Sign "boy" then sign "same" by putting your hands together.</p>
+                    <button class="btn-small" onclick="playVideo('brother')">▶ See Sign</button>
+                </div>
+
+                <div class="word-card">
+                    <div class="word-icon">👶</div>
+                    <h3>Baby</h3>
+                    <p>Rock your arms as if holding and rocking a baby.</p>
+                    <button class="btn-small" onclick="playVideo('baby')">▶ See Sign</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Daily Activities Section -->
+        <section class="words-section">
+            <h2>Daily Activities</h2>
+            <div class="words-grid">
+                <div class="word-card">
+                    <div class="word-icon">🍽️</div>
+                    <h3>Eat</h3>
+                    <p>Bring your fingers to your mouth as if eating food.</p>
+                    <button class="btn-small" onclick="playVideo('eat')">▶ See Sign</button>
+                </div>
+
+                <div class="word-card">
+                    <div class="word-icon">🚶</div>
+                    <h3>Walk</h3>
+                    <p>Move your fingers forward alternately as if walking on a surface.</p>
+                    <button class="btn-small" onclick="playVideo('walk')">▶ See Sign</button>
+                </div>
+
+                <div class="word-card">
+                    <div class="word-icon">💤</div>
+                    <h3>Sleep</h3>
+                    <p>Place both hands together on the side of your face and close your eyes.</p>
+                    <button class="btn-small" onclick="playVideo('sleep')">▶ See Sign</button>
+                </div>
+
+                <div class="word-card">
+                    <div class="word-icon">📚</div>
+                    <h3>Study</h3>
+                    <p>Point to your eye, then open your hands as if reading an open book.</p>
+                    <button class="btn-small" onclick="playVideo('study')">▶ See Sign</button>
+                </div>
+
+                <div class="word-card">
+                    <div class="word-icon">🏃</div>
+                    <h3>Run</h3>
+                    <p>Bend your elbows and move your arms as if running.</p>
+                    <button class="btn-small" onclick="playVideo('run')">▶ See Sign</button>
+                </div>
+
+                <div class="word-card">
+                    <div class="word-icon">🎮</div>
+                    <h3>Play</h3>
+                    <p>Wiggle your fingers at your sides as if having fun.</p>
+                    <button class="btn-small" onclick="playVideo('play')">▶ See Sign</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h4>About Us</h4>
+                <p>Sign Language Hub is dedicated to making sign language accessible to everyone, breaking down communication barriers.</p>
+            </div>
+            <div class="footer-section">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="alphabets.html">Alphabets</a></li>
+                    <li><a href="numbers.html">Numbers</a></li>
+                    <li><a href="words.html">Common Words</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Contact Us</h4>
+                <p>Email: info@signlanguagehub.com</p>
+                <p>Phone: 1-800-SIGN-123</p>
+            </div>
+            <div class="footer-section">
+                <h4>Follow Us</h4>
+                <div class="social-links">
+                    <a href="#" target="_blank"><i class="fab fa-facebook"></i></a>
+                    <a href="#" target="_blank"><i class="fab fa-twitter"></i></a>
+                    <a href="#" target="_blank"><i class="fab fa-youtube"></i></a>
+                    <a href="#" target="_blank"><i class="fab fa-instagram"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Sign Language Learning Hub. All rights reserved. | Designed for accessibility.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
